@@ -1,6 +1,6 @@
 # Movie Recommender System
 
-Live Demo: **https://mrs-aavesh-k.streamlit.app**
+Live Demo: **https://five-movies.streamlit.app**
 
 Content-based movie recommender built on the TMDB 5000 dataset. It suggests 5 similar movies from overview, genres, keywords, cast and director using TF-IDF and cosine similarity.
 
